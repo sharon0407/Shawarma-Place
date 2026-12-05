@@ -137,12 +137,18 @@
   </section>
 
   <!--order inquiry form-->
-  <section id="order-inquiry" class="py-5 bg-light">
+  <section id="order-inquiry" class="py-5">
     <div class="container">
-      <h2 class="fw-bold mb-4">Order Inquiry</h2>
+        <div class="row justify-content-center">
+            <div class="col-12 col-md-8 col-lg-6">
+                <div class="card border-0 shadow-sm p-4">
+                    <div class="text-center mb-4"></div>
+                <h2 class="fw-bold mb-2">Contact & Orders?</h2>
+                <p class="text-muted mb-0">Have a question or a bulk order, Send us a message and we'll get back to you as soon as possible.</p>
+            </div>
       <form>
         <div class="mb-3">
-          <label for="name" class="form-label">Name</label>
+          <label for="name" class="form-label">Full Name</label>
           <input type="text" class="form-control" id="name" placeholder="Enter your name">
         </div>
         <div class="mb-3">
@@ -150,12 +156,23 @@
           <input type="email" class="form-control" id="email" placeholder="Enter your email">
         </div>
         <div class="mb-3">
+          <label for="orderType" class="form-label">Inquiry Type</label>
+          <select class="form-control" id="orderType">
+            <option selected>General Questions</option>
+            <option value="question">Takeaway/ Bulk Order</option>
+            <option value="catering">event catering</option>
+          </select>
+        </div>
+        <div class="mb-4">
           <label for="message" class="form-label">Message</label>
-          <textarea class="form-control" id="message" rows="4" placeholder="Enter your message"></textarea>
+          <textarea class="form-control" id="message" rows="4" placeholder="write your message or order details here..."></textarea>
         </div>
         <button type="submit" class="btn btn-warning btn-lg fw-bold px-4">Submit</button>
       </form>
     </div>
+</div>
+    </div>
+</div>
   </section>
 
   <!--footer-->
