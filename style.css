@@ -1,6 +1,31 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0;
+}
+
 .custom-nav {
     background-color: #dc2626;
     }
+
+    .custom-nav .nav-link {
+        color: #fff;
+        margin-right: 100px;
+    }
+
+    .custom-nav .nav-link:hover {
+    color: #e7b964;
+}
+
+.custom-nav .navbar-brand {
+    color: rgb(19, 19, 19);
+    font-size: 24px;
+    font-weight: bold;
+}
 
     .hero-banner {
         background-color: linear-gradient(rgba(0, 0, 0, 0.72), rgba(0, 0, 0, 0.72)), url('images (8).jpeg') center/cover no-repeat;
