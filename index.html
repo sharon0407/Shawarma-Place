@@ -1,1 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Shawarma Place Freshly Grilled Wraps & Platters</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheets" href="style.css">
+  </head>
+  <body>
+    
+    <!--nav bar-->
+    <nav class="navbar navbar-expand-lg navbar-dark custom-nav sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="#home">
+                <img src="images.png" alt="Shawarma Place Logo" height="40" class="bg-white rounded p-1">
+                <span>Shawarma Place</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collaspe" data-bs-target="skNav" aria-controls="skNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon">
+                </span>
+            </button>
+            <div class="collapse navbar-collapse" id="skNav">
+                <ul class="navbar-nav ms-auto gap-lg-3">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="#menu">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="#contact">Visit Us</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
 
+    <!--hero section-->
+    <header id="home" class="hero-banner text-white d-flex align-items-center text-center">
+        <div class="container py-5">
+            <span class="badge text-bg-warning text-dark mb-3 px-3 py-2 fw-bold">Freshly Grilled Daily</span>
+            <h1 class="display-4 fw-bold mb-3">Home of the Royal Shawarma</h1>
+            <p class="lead mx-auto mb-4 hero-subtitle">
+                Flame-grilled wraps, crispy chips and signature garlic & chilli sauce made fresh to order
+            </p>
+            <a href="#menu" class="btn btn-warning btn-lg fw-bold px-4">Explore Menu</a>
+        </div>
+    </header>
+
+    <!--menu section-->
+    <section id="menu" class="py-5">
+      <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold mb-2">The Menu</h2>
+            <p class="text-muted mb-0">Tap-friendly cards built for you</p>
+        </div>
+        
+        <div class="row g-4">
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 border-0 shadow-sm menu-card overflow-hidden">
+                    <img src="images (8).jpeg" class="card-img-top menu-img" alt="Shawarma Platter with fries and sauces">
+                    <div class="card-body d-flex flex-column p-4">
+                        <div class="d-flex justify-content-between align-items-center pt-3 border-top">
+                            <span class="fw-bold fs-5">R95</span>
+                            <span class="small text-muted">Full Meal</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 border-0 shadow-sm menu-card overflow-hidden">
+                <img src="images (7).jpeg" class="card-img-top menu-img" alt="loaded chicken and vienna shawarma">
+                <div class="card-body d-flex flex-column p-4">
+                    <div class="d-flex justify-content-between align-items-start mb-2">
+                        <h5 class="card-title fw-bold mb-0">Loaded Chicken & Vienna</h5>
+                        <span class="badge text-bg-warning text-dark">Popular</span>
+                    </div>
+                    <p class="card-text text-muted flex-grow-1">
+                        Toasted pita packed with tender spiced chicken, smoked vienna and creamy house special sauce.
+                    </p>
+                    <div class="d-flex justify-content-between align-items-center pt-3 border-top">
+                        <span class="fw-bold fs-5">R75</span>
+                        <span class="small text-muted">Regular/ Large</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 border-0 shadow-sm menu-card overflow-hidden">
+                <img src="images (6).jpeg" class="card-img-top menu-img" alt="Classic steak shawarma wrap">
+                <div class="card-body d-flex flex-column p-4">
+                    <div class="d-flex justify-content-between align-items-start mb-2">
+                        <h5 class="card-title fw-bold mb-0">Classic Steak Shawarma</h5>
+                        <span class="badge text-bg-dark">Classic</span>
+                    </div>
+                    <p class="card-text text-muted flex-grow-1">
+                        Juicy marinated beef strips wrapped with cripsy lettuce, tomatoes, red onions and golden chips
+                    </p>
+                    <div class="d-flex justify-content-between align-items-center pt-3 border-top">
+                        <span class="fw-bold fs-5">R80</span>
+                        <span class="small text-muted">Mild/ Hot</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</section>
+
+<!--footer-->
+<footer id="contact" class="py-4 bg-dark text-white text-center">
+    <div class="container">
+        <p class="fw-bold mb-1">Shawarma Place</p>
+        <p class="small text-secondary mb-0"> Open Daily .Freshly Grilled Wraps & Platters.</p>
+    </div>
+</footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+  </body>
+</html>

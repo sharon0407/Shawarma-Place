@@ -1,1 +1,27 @@
+.custom-nav {
+    background-color: #dc2626;
+    }
 
+    .hero-banner {
+        background-color: linear-gradient(rgba(0, 0, 0, 0.72), rgba(0, 0, 0, 0.72)), url('images (8).jpeg') center/cover no-repeat;
+        min-height: 60vh;
+        border-bottom: 5px solid #f59e0b;
+    }
+
+    .hero-subtitle {
+        max-width: 600px;
+    }
+
+    .menu-img {
+        height: 230px;
+        width: 100%;
+        object-fit: cover;
+    }
+
+    .menu-card{
+        transition: transform 0.2s ease;
+    }
+
+    .menu-card:hover {
+        transform: translateY(-5px);
+    }
