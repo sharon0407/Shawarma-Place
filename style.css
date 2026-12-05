@@ -28,7 +28,7 @@ body{
 }
 
     .hero-banner {
-        background-color: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.65)), url('images-5.jpeg') center/cover no-repeat;
+        background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.65)), url('images-5.jpeg') center/cover no-repeat;
         min-height: 60vh;
         border-bottom: 5px solid #f59e0b;
     }
